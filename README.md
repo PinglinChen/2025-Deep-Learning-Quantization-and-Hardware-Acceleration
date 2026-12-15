@@ -16,7 +16,7 @@ The INT8 QAT model places `self.quant` and `self.dequant` at the beginning and e
 </p>
 <p align="center"><em>Per-class AP: FP32 (left) and Int8 QAT (right)</em></p>
 
-The Int8 QAT model shows a 7.48% mAP degradation compared to the FP32 baseline. The largest drops appear in boat (−9.12%) and cow (−9.65%), whereas bicycle, car, and motorbike remain nearly unchanged. Both models perform best on cat and worst on pottedplant.
+Int8 QAT shrinks the model **3.8×** (38.0 MB to 10.0 MB) while retaining **92.5% of the FP32 baseline mAP** (0.507 vs. 0.548). The largest drops appear in boat (−9.12%) and cow (−9.65%), whereas bicycle, car, and motorbike remain nearly unchanged. Both models perform best on cat and worst on pottedplant.
 
 Demo detection results on test images, with FP32 on the left and Int8 QAT on the right:
 
@@ -26,7 +26,7 @@ Demo detection results on test images, with FP32 on the left and Int8 QAT on the
 </p>
 <p align="center"><em>Detection results: FP32 (left) and Int8 QAT (right)</em></p>
 
-The Int8 QAT model achieves approximately **16× faster inference** (0.024 s vs. 0.396 s). The detection results show that the quantized model produces **comparable detection quality** across all 20 VOC categories.
+In a single-image test, the Int8 QAT model ran in 0.024 s vs. 0.396 s for FP32. The detection results show that the quantized model produces comparable detection quality across all 20 VOC categories.
 
 ---
 
